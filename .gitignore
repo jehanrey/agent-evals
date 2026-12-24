@@ -1,0 +1,8 @@
+node_modules/
+runs/
+coverage/
+.DS_Store
+instructions/
+experiments/*
+!experiments/working-together.ts
+!experiments/collaborative-redesign.ts

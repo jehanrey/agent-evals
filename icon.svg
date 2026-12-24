@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">agent-evals — Turn Trace: Edit in the Middle</title>
+  <rect width="64" height="64" rx="15" fill="#211941"/>
+  <g stroke="#ddd0ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 19h23q9 0 9 9t-9 9H25q-9 0-9 9v1h26" fill="none"/>
+    <circle cx="16" cy="19" r="4" fill="#ddd0ff"/>
+    <circle cx="43" cy="47" r="4" fill="#ddd0ff"/>
+  </g>
+  <rect x="43" y="23" width="10" height="10" rx="1.5" fill="#b5f878"/>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "name": "agent-evals",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "demo": "node test/demo.ts",
+    "evaluate": "node src/cli.ts evaluate",
+    "live": "node src/cli.ts live",
+    "plan": "node src/experiment-cli.ts plan",
+    "experiment": "node src/experiment-cli.ts run",
+    "report": "node src/report-cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.0.0"
+  }
+}
